@@ -11,5 +11,5 @@
     "manifest:generate": "node scripts/export-manifest.mjs",
     "manifest:check": "node scripts/export-manifest.mjs --check"
   },
-  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2" }
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.3" }
 }
